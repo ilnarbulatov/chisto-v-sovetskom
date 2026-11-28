@@ -31,7 +31,7 @@ event_bot/
 
 ### 1. Клонирование репозитория
 ```bash
-git clone https://github.com
+git clone https://github.com/ilnarbulatov/chisto_v_sovetskom_bot
 cd chisto-v-sovetskom/event_bot
 
 ```
