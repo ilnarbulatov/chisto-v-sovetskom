@@ -20,7 +20,6 @@ event_bot/
 │   ├── states.py         # Состояния диалогов (ConversationHandler)
 │   ├── tasks.py          # Логика заданий 
 │   └── utils.py          # Вспомогательные функции и фильтрация текста
-├── .env                  # Переменные окружения 
 ├── .gitignore            # Список исключений для Git
 ├── main.py               # Точка входа для запуска бота
 ├── README.md             # Документация проекта
@@ -32,7 +31,7 @@ event_bot/
 ### 1. Клонирование репозитория
 ```bash
 git clone https://github.com/ilnarbulatov/chisto_v_sovetskom_bot
-cd chisto-v-sovetskom/event_bot
+cd chisto_v_sovetskom_bot/event_bot
 
 ```
 
